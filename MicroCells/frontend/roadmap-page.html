@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lộ trình Cá nhân hóa - MicroCells</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/roadmap.css">
+</head>
+<body>
+    <header class="navbar" role="banner">
+        <div class="logo" aria-label="Trang chủ MicroCells">MicroCells AI</div>
+        <nav class="nav-links" aria-label="Điều hướng chính">
+            <a href="index.html">Tổng quan</a>
+            <a href="test-page.html">Đánh giá</a>
+            <a href="analytics-page.html">Dự báo Xu hướng</a>
+            <a href="roadmap-page.html" class="active" aria-current="page">Lộ trình</a>
+        </nav>
+    </header>
+
+    <main class="roadmap-container" role="main">
+        <section class="target-setup-card">
+            <div class="target-header">
+                <h1>Lộ Trình Bứt Phá Điểm Số</h1>
+                <p>AI đã phân tích bài Test của bạn. Hãy chọn mục tiêu để hệ thống vẽ đường đi tối ưu nhất.</p>
+            </div>
+            <div class="target-controls">
+                <div class="score-input">
+                    <label for="current-score">Điểm hiện tại:</label>
+                    <input type="text" id="current-score" value="6.5" disabled class="disabled-input">
+                </div>
+                <div class="score-input">
+                    <label for="target-score">Mục tiêu của bạn:</label>
+                    <select id="target-score">
+                        <option value="8">8.0+ (Khá giỏi)</option>
+                        <option value="9" selected>9.0+ (Xuất sắc)</option>
+                    </select>
+                </div>
+                <button class="btn-primary update-btn">Cập nhật Lộ trình</button>
+            </div>
+        </section>
+
+        <section class="timeline-section">
+            <div class="timeline">
+                
+                <article class="timeline-item completed">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <span class="timeline-date">Tuần 1 - 4 (Đã hoàn thành)</span>
+                        <h3>Chặng 1: Lấp lỗ hổng Nền tảng (Mục tiêu 7.0)</h3>
+                        <p>Tập trung ôn lại Hàm số cơ bản và Hình không gian khối đa diện. Đây là phần bạn làm sai nhiều nhất trong bài Test.</p>
+                        <ul class="task-list">
+                            <li>✔️ Hoàn thành 5 chuyên đề lý thuyết.</li>
+                            <li>✔️ Giải 150 bài tập mức độ Nhận biết/Thông hiểu.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item active-stage">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <span class="timeline-date">Tuần 5 - 8 (Hiện tại)</span>
+                        <h3>Chặng 2: Nâng cao & Vận dụng (Mục tiêu 8.0)</h3>
+                        <p>Bắt đầu tiếp cận các bài toán Min/Max, Tích phân hàm ẩn và Phương pháp tọa độ trong không gian Oxyz.</p>
+                        <ul class="task-list">
+                            <li>⏳ Luyện kỹ năng bấm máy tính Casio tối ưu thời gian.</li>
+                            <li>⏳ Giải mã 200 bài tập mức độ Vận dụng.</li>
+                        </ul>
+                        <button class="btn-action">Học tiếp chuyên đề</button>
+                    </div>
+                </article>
+
+                <article class="timeline-item locked">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <span class="timeline-date">Tuần 9 - 12 (Sắp tới)</span>
+                        <h3>Chặng 3: Thực chiến & Luyện đề (Mục tiêu 9.0+)</h3>
+                        <p>Luyện đề thi thử sát với ma trận dự báo của AI. Ép thời gian làm bài xuống dưới 80 phút/đề.</p>
+                        <ul class="task-list">
+                            <li>🔒 Phân tích kỹ thuật giải câu Vận dụng cao (Oxyz, Số phức).</li>
+                            <li>🔒 Thi thử thực chiến mỗi tuần 2 đề.</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>

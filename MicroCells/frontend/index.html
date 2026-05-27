@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MicroCells - Trợ lý AI Ôn thi Toán THPTQG</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">MicroCells AI</div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Tổng quan</a>
+            <a href="test-page.html">Đánh giá</a>
+            <a href="analytics-page.html">Dự báo Xu hướng</a>
+            <a href="roadmap-page.html">Lộ trình</a>
+        </nav>
+        <div class="user-profile">
+            <span>Chào, Sĩ tử!</span>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="hero-section">
+            <h1>Sẵn sàng bứt phá điểm số môn Toán!</h1>
+            <p>Hệ thống AI dự báo xu hướng và cá nhân hóa lộ trình dành riêng cho bạn.</p>
+            <div class="countdown-box">
+                <h3>Thời gian tới kỳ thi THPTQG:</h3>
+                <div id="countdown-timer" class="timer-display">
+                    -- Ngày -- Giờ
+                </div>
+            </div>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card">
+                <div class="card-icon">📝</div>
+                <h2>Đánh giá năng lực</h2>
+                <p>Làm bài test 50 câu để AI xác định ngay các lỗ hổng kiến thức của bạn.</p>
+                <a href="test-page.html" class="btn-primary">Làm bài ngay</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="card-icon">📈</div>
+                <h2>Dự báo Xu hướng (AI)</h2>
+                <p>Xem ma trận đề thi dự kiến qua các năm và định hướng giải chi tiết.</p>
+                <a href="analytics-page.html" class="btn-primary">Xem báo cáo</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="card-icon">🎯</div>
+                <h2>Lộ trình Cá nhân hóa</h2>
+                <p>Mục tiêu 8+ hay 9+? Nhận lộ trình chia nhỏ chặng đường ôn luyện.</p>
+                <a href="roadmap-page.html" class="btn-primary">Thiết lập mục tiêu</a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Logic đếm ngược cơ bản (Giả sử thi vào cuối tháng 6)
+        function updateCountdown() {
+            const examDate = new Date('2026-06-25T00:00:00'); 
+            const now = new Date();
+            const diff = examDate - now;
+
+            if (diff > 0) {
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                document.getElementById('countdown-timer').innerText = `${days} Ngày ${hours} Giờ`;
+            } else {
+                document.getElementById('countdown-timer').innerText = "Đã đến ngày thi!";
+            }
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>

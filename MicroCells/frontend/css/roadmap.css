@@ -1,0 +1,188 @@
+/* Container chính */
+.roadmap-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Khu vực thiết lập mục tiêu */
+.target-setup-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+    border: 1px solid #e2e8f0;
+}
+
+.target-header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.target-header p {
+    color: #7f8c8d;
+    margin-bottom: 25px;
+}
+
+.target-controls {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.score-input {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 200px;
+}
+
+.score-input label {
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.score-input input, .score-input select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.score-input input:focus, .score-input select:focus {
+    border-color: #3498db;
+}
+
+.disabled-input {
+    background-color: #f1f5f9;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.update-btn {
+    padding: 12px 25px;
+    height: fit-content;
+}
+
+/* --- Thiết kế Timeline --- */
+.timeline-section {
+    position: relative;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+/* Đường kẻ dọc xuyên suốt timeline */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 7px; /* Căn giữa chấm tròn */
+    width: 2px;
+    background-color: #cbd5e1;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+/* Chấm tròn mốc thời gian */
+.timeline-dot {
+    position: absolute;
+    left: -30px;
+    top: 20px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #cbd5e1;
+    border: 3px solid #f8f9fa;
+    z-index: 2;
+}
+
+/* Trạng thái các chặng */
+.completed .timeline-dot { background-color: #27ae60; } /* Xanh lá */
+.active-stage .timeline-dot { 
+    background-color: #3498db; 
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.2);
+} /* Xanh dương có quầng sáng */
+.locked .timeline-dot { background-color: #95a5a6; } /* Xám */
+
+.timeline-content {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.timeline-date {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #3498db;
+    background-color: #ebf5fb;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.timeline-content h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.timeline-content p {
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+.task-list {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.task-list li {
+    font-size: 14.5px;
+    color: #34495e;
+    margin-bottom: 8px;
+    padding-left: 25px;
+    position: relative;
+}
+
+/* Nút hành động trong chặng hiện tại */
+.btn-action {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-action:hover { background-color: #2980b9; }
+
+/* Làm mờ chặng chưa mở khóa */
+.locked .timeline-content {
+    opacity: 0.7;
+    background-color: #f8fafc;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .target-controls { flex-direction: column; align-items: stretch; }
+    .score-input, .update-btn { width: 100%; }
+}

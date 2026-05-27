@@ -1,0 +1,58 @@
+# ==========================================
+# 1. Môi trường ảo & Dependencies (Python)
+# ==========================================
+.venv/
+venv/
+env/
+Lib/
+#Scripts/
+
+# ==========================================
+# 2. File tự động sinh của Python (Bytecode)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# 3. Biến môi trường & Bảo mật (Cực kỳ quan trọng)
+# ==========================================
+.env
+.env.local
+.env.*
+*.pem
+
+# ==========================================
+# 4. Cấu hình hệ điều hành & IDE (Code Editor)
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ==========================================
+# 5. Dữ liệu & Trọng số AI (Không push file nặng lên Git)
+# ==========================================
+# Bỏ qua các thư mục chứa trọng số mô hình AI
+weights/
+models/*.pt
+models/*.pth
+models/*.h5
+
+# Bỏ qua dữ liệu thô (đề thi, file quét OCR)
+data/raw/
+*.csv
+*.xlsx
+*.pdf
+*.jpg
+*.png
+
+# ==========================================
+# 6. Log files (Lịch sử chạy hệ thống)
+# ==========================================
+*.log
+logs/

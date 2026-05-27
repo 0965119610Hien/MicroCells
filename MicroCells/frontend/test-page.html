@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đánh giá năng lực - MicroCells</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/test-page.css">
+</head>
+<body>
+    <header class="navbar" role="banner">
+        <div class="logo" aria-label="Trang chủ MicroCells">MicroCells AI</div>
+        <nav class="nav-links" aria-label="Điều hướng chính">
+            <a href="index.html">Tổng quan</a>
+            <a href="test-page.html" class="active" aria-current="page">Đánh giá</a>
+            <a href="analytics-page.html">Dự báo Xu hướng</a>
+            <a href="roadmap-page.html">Lộ trình</a>
+        </nav>
+    </header>
+
+    <div class="exam-statusbar">
+        <div class="exam-title">
+            <h2>Bài Test Đánh Giá Lỗ Hổng Kiến Thức - Môn Toán</h2>
+            <span class="exam-subtitle">Thời gian: 90 phút | 50 câu hỏi</span>
+        </div>
+        <div class="timer-box" aria-label="Đồng hồ đếm ngược">
+            <span class="timer-icon">⏱️</span>
+            <span id="time-display" class="time-remaining">90:00</span>
+        </div>
+        <button class="btn-submit" onclick="submitExam()">Nộp bài ngay</button>
+    </div>
+
+    <main class="test-container" role="main">
+        <section class="question-section" aria-label="Nội dung câu hỏi">
+            <div class="question-header">
+                <h3 id="question-number">Câu 1:</h3>
+                <span class="question-tag" id="question-type">Nhận biết</span>
+            </div>
+            
+            <div class="question-content" id="question-text">
+                Đang tải nội dung câu hỏi...
+            </div>
+
+            <div class="options-container" id="options-container">
+                </div>
+
+            <div class="navigation-btns">
+                <button class="btn-nav outline" onclick="prevQuestion()">⬅ Câu trước</button>
+                <button class="btn-nav fill" onclick="nextQuestion()">Câu sau ➡</button>
+            </div>
+        </section>
+
+        <aside class="palette-section" aria-label="Bảng điều khiển câu hỏi">
+            <div class="palette-header">
+                <h3>Danh sách câu hỏi</h3>
+                <div class="palette-stats">
+                    <span id="answered-count">0</span>/50 đã làm
+                </div>
+            </div>
+            <div class="question-grid" id="question-grid">
+                </div>
+            <div class="palette-legend">
+                <div class="legend-item"><span class="box box-active"></span> Đang chọn</div>
+                <div class="legend-item"><span class="box box-answered"></span> Đã làm</div>
+                <div class="legend-item"><span class="box box-empty"></span> Chưa làm</div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="js/test-page.js"></script>
+</body>
+</html>
